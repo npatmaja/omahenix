@@ -4,6 +4,8 @@
   system.primaryUser = machine.home.username;
   system.stateVersion = 6;
 
+  programs.fish.enable = true;
+
   services.openssh = {
     enable = true;
     extraConfig = ''
