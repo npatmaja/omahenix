@@ -26,8 +26,13 @@
   };
 
   environment.systemPackages = with pkgs; [
+    age
+    gh
+    git
     kitty
+    neovim
     omniwm
+    sops
   ];
 
   # Start OmniWM from the copy nix-darwin refreshes on every switch, so login

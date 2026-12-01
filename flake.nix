@@ -35,7 +35,8 @@
 					modules = [
 						./machine.nix
 						./home.nix
-					];
+					]
+					++ nixpkgs.lib.optional (builtins.pathExists ./machine-local.nix) ./machine-local.nix;
 				};
 
 			forAllSystems = f:
